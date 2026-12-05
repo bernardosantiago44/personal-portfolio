@@ -26,7 +26,7 @@ export const profile = {
   eyebrow: 'Portfolio / 2026',
   role: 'Backend Developer',
   location: 'Jalisco, Mexico',
-  availability: 'Available for work',
+  availability: 'Currently working at Oracle',
   summary:
     'Computer Science student building reliable backend systems, data products, and full-stack tools for teams that need clear workflows and dependable software.',
   current: {
